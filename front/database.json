@@ -1,5 +1,10 @@
 {
-    "usuarios" :[],
+    "usuarios" :[
+        {
+            "email": "gmail@gmail.com",
+            "password":"12345"
+        }
+    ],
     "registros": []
     
 }
